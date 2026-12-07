@@ -34,7 +34,7 @@
 
 ## this is me :)
 
-Hi, I'm **Carlos**, an AI engineer and software lead building from Madrid, Spain 🇪🇸.
+Hi, I'm **Carlos**, an Senior AI Engineer building from Madrid, Spain 🇪🇸.
 
 - 🚀 **AI & Software Lead at Lognext** — production AI, architecture and AI-assisted engineering.
 - 🤖 Building **agentic systems** with MCP, RAG, context engineering, evaluation and tool use.
